@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>가성비 카페 지도</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <div class="hud">
+    <div class="legend">
+      <p>가성비 테이크아웃</p>
+      <ul id="brand-list">
+        <li><button type="button" data-brand="compose"><img src="icons/compose.svg" alt="" />컴포즈</button></li>
+        <li><button type="button" data-brand="mega"><img src="icons/mega.svg" alt="" />메가</button></li>
+        <li><button type="button" data-brand="mammoth"><img src="icons/mammoth.png" alt="" />메머드</button></li>
+        <li><button type="button" data-brand="tenpercent"><img src="icons/tenpercent.svg" alt="" />텐퍼센트</button></li>
+        <li><button type="button" data-brand="oozy"><img src="icons/oozy.svg" alt="" />우지커피</button></li>
+      </ul>
+      <select id="hour-filter">
+        <option value="">오픈 시간</option>
+        <option value="7">오전 7시 오픈</option>
+        <option value="8">오전 8시 오픈</option>
+        <option value="9">오전 9시 오픈</option>
+      </select>
+    </div>
+
+    <button id="my-location" type="button" aria-label="내 위치">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.2" fill="currentColor"/>
+        <path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="setup">
+    <form id="key-form">
+      <h1>가성비 카페 지도</h1>
+      <p>JavaScript 키를 넣으면 지도를 띄웁니다.</p>
+      <ol>
+        <li><a href="https://developers.kakao.com" target="_blank" rel="noreferrer">카카오 디벨로퍼스</a>에서 앱 생성</li>
+        <li>앱 키에서 <strong>JavaScript 키</strong> 복사</li>
+        <li>플랫폼에 <code>http://localhost:8080</code> 도메인 등록</li>
+      </ol>
+      <input id="app-key" type="text" placeholder="JavaScript 키" autocomplete="off" required />
+      <button type="submit">지도 보기</button>
+    </form>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

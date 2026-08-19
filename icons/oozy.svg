@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#5C3317"/>
+  <ellipse cx="32" cy="34" rx="14" ry="16" fill="#F3E6D0"/>
+  <path d="M32 22c4 6 4 12 0 18-4-6-4-12 0-18z" fill="#5C3317"/>
+  <text x="32" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#F3E6D0">OOZY</text>
+</svg>
